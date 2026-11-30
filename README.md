@@ -1,15 +1,15 @@
-# Demo para el Establecimiento
+# Cafetería Bahía Blanca — Demo
 
-Esta demo fue generada con Gemini.
+Propuesta de web para Cafetería Bahía Blanca (Chamartín).
 
-Enlace original: https://share.gemini.google/38zMNBqrXWoB
+**Repositorio principal:** https://github.com/Davxx44/cafeteria-bahia-blanca
 
-## Notas
+Este repositorio se creó por error. Usa el enlace de arriba.
 
-No se pudo extraer el contenido HTML completo de la página compartida debido a un error en la carga ("Something went wrong"). 
+La demo está en: https://github.com/Davxx44/cafeteria-bahia-blanca
 
-Si puedes proporcionar el código HTML de la Canvas o una descripción de la demo, puedo añadirlo aquí y activar GitHub Pages para que tenga un enlace público.
-
----
-
-Creado para presentar al establecimiento.
+Para verla publicada (GitHub Pages):
+1. Entra en el repositorio `cafeteria-bahia-blanca`
+2. Settings → Pages
+3. Source: Deploy from a branch → main / root
+4. El enlace será: https://davxx44.github.io/cafeteria-bahia-blanca/
